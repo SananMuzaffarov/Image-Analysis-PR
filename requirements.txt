@@ -1,0 +1,6 @@
+opencv-python>=4.5
+numpy>=1.21
+scipy>=1.7
+scikit-image>=0.19
+Pillow>=9.0
+matplotlib>=3.5

@@ -1,0 +1,4 @@
+method,psnr,ssim
+A. LIME (fixed gamma 0.8),15.8606,0.42
+B. + adaptive exposure,16.0704,0.4473
+C. + adaptive denoising (full),16.8427,0.7278

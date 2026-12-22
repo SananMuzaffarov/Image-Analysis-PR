@@ -1,0 +1,7 @@
+method,best_psnr,best_ssim,pairs
+Gamma (adaptive),180,19,500
+Histogram Eq.,72,2,500
+CLAHE,14,8,500
+MSRCR,59,1,500
+LIME,65,0,500
+Ours (LIME-AE-DN),110,470,500

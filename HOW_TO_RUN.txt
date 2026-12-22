@@ -1,0 +1,13 @@
+Run everything from zero (in this folder):
+
+  pip install -r requirements.txt
+
+  python make_dataset.py     1. builds my_dataset/pairs from my_dataset/normal (same pairs every time, seed 2026)
+  python evaluate.py         2. my 14 photos        -> results/        (about 2 minutes)
+  python get_lol.py          3. downloads the other 485 LOL pairs (about 350 MB) into lol_dataset/our485
+  python evaluate_lol.py     4. LOL, 500 real pairs -> results_lol/    (about 25 minutes on 2 CPU cores)
+
+  python app.py              the desktop program
+
+Quick LOL run without the download (15 standard test pairs only, about 3 minutes):
+  python evaluate_lol.py --only-eval15
